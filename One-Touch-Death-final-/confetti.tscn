@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxg4ieji3ddas"]
+
+[sub_resource type="Curve" id="Curve_sudau"]
+_data = [Vector2(0.0136986375, 0.056179762), 0.0, 0.0, 0, 0, Vector2(1, 0.25842702), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="confetti" type="Node2D"]
+
+[node name="green" type="CPUParticles2D" parent="."]
+amount = 30
+explosiveness = 0.6
+randomness = 0.2
+local_coords = true
+direction = Vector2(0, -1)
+gravity = Vector2(0, 100)
+initial_velocity_min = 65.0
+initial_velocity_max = 130.0
+angular_velocity_min = 280.0
+angular_velocity_max = 280.0
+linear_accel_min = 11.38
+linear_accel_max = 11.38
+scale_amount_max = 10.0
+scale_amount_curve = SubResource("Curve_sudau")
+color = Color(0.13235149, 0.52198833, 0.1570814, 1)
+
+[node name="red" type="CPUParticles2D" parent="."]
+amount = 30
+explosiveness = 0.6
+randomness = 0.2
+local_coords = true
+direction = Vector2(0, -1)
+gravity = Vector2(0, 100)
+initial_velocity_min = 65.0
+initial_velocity_max = 130.0
+angular_velocity_min = 280.0
+angular_velocity_max = 280.0
+linear_accel_min = 11.38
+linear_accel_max = 11.38
+scale_amount_max = 10.0
+scale_amount_curve = SubResource("Curve_sudau")
+color = Color(0.6350381, 0.2401309, 0.15400499, 1)
+
+[node name="yellow" type="CPUParticles2D" parent="."]
+amount = 30
+explosiveness = 0.6
+randomness = 0.2
+local_coords = true
+direction = Vector2(0, -1)
+gravity = Vector2(0, 100)
+initial_velocity_min = 65.0
+initial_velocity_max = 130.0
+angular_velocity_min = 280.0
+angular_velocity_max = 280.0
+linear_accel_min = 11.38
+linear_accel_max = 11.38
+scale_amount_max = 10.0
+scale_amount_curve = SubResource("Curve_sudau")
+color = Color(0.83459747, 0.7519155, 0.18337953, 1)
